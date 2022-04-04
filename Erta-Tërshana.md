@@ -2,7 +2,7 @@
 
 
 # Week 1
-## # 28 March 2022
+### 28 March 2022
 Today we had our first group meeting. We started brainstorming about different ideas that we could use on our project, the name of the group, and our skills.
 
 There were three different ideas that I came up with :
