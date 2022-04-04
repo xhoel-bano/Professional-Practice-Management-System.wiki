@@ -1,5 +1,5 @@
 # Week 2
-Today we had our first group meeting. We started brainstorming about different ideas that we could use on our project, the name of the group, and our skills.Today we had our first group meeting. We started brainstorming about different ideas that we could use on our project, the name of the group, and our skills.Today we had our first group meeting. We started brainstorming about different ideas that we could use on our project, the name of the group, and our skills.Today we had our first group meeting. We started brainstorming about different ideas that we could use on our project, the name of the group, and our skills.
+
 
 # Week 1
 28 March 2022
