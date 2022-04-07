@@ -1,5 +1,6 @@
 # Week 2
 
+***
 
 # Week 1 - 30 March 2022
 * We had our first group meeting. We shared our ideas about the project and  name of the group. 
