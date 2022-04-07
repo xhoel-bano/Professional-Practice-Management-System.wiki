@@ -1,3 +1,7 @@
+# Week 2 (April 06, 2022)
+
+***
+
 # Week 1 (March 30, 2022)
 **First group meeting, breaking the ice!**
 
@@ -5,20 +9,19 @@ We introduce ourselves to each other and made a discussion about the project and
 What we concretely discussed in our first meeting:
 
 * Choosing the leader.
-  * I was chosen the leader by my friends.
+  * Xhoel Bano was chosen as the leader by his friends.
 
-* Discuss and brainstorm the project idea based on our expectations by explaining its impact on our society and community.
-  * I come up with Professional Practice Management System (PPMS) idea. Together with an idea of my friend Erta (Template Builder) we combined it and we choosed it as our main project idea. But why I thought about PPMS:
-    * An automated way to manage the Professional Practice course.
-    * Increases reliability of paperwork.
-    * Time-efficient.
-    * Environmental friendly by reducing tons of paper used by students to document their work.
-    * Helps students market themselves.
-    * Helps business advertise their job vacancies.
-    * Helps young graduate to stay in touch with businesses.
-
+* Discuss and brainstorm the project idea based on our expectations by explaining its impact on our society and community. Project Ideas proposed:
+  * Subtitles Generator
+  * Worker Management System
+  * Hotel Management System
+  * Template Builder
+  * Artificial Assistance
+  * Game development
+  * Professional Practice Management System
+  
 * Discussed the group name. 
   * After various suggestions we selected “Bit7”.
 
 * Discussed the software to organize the work and workflow methodologies. 
-  * My friends suggested to me as a leader various software for work organization and group communication that they have used before and felt very comfortable working with them. I can mention WhatsApp, Slack, Asana, Trello, and Drive. In the end we decided to choose the appropriate software next week, after we would have choose our final work method and flow methodologies.
+  * We suggested various software for work organization and group communication means that we had used before and felt very comfortable working with them. We mentioned WhatsApp, Slack, Asana, Trello, and Drive. In the end, we decided to choose the appropriate software next week, after we would have chosen our final work method and flow methodologies.
