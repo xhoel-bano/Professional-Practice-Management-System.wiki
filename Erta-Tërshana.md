@@ -3,8 +3,11 @@
 
 # Week 2 (April 06, 2022)
 
-At today's meeting, on 6 April 2022, we talked about the project in a more detailed way. 
+At today's meeting, on `6 April 2022`, we talked about the project in a more detailed way. 
 One of the main topics was how the program will work and how will the work be divided.
+
+-write the works down and what you were assigned-
+
 One of the assignments we had was to research design and ideas regarding the project we decided on.
 I did some research regarding the UI and some small features that can be added.
 > Below I have attached the file that contains this research.
