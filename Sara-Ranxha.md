@@ -1,4 +1,10 @@
 # Week 2 (6 April, 2022)
+Today, we discussed about the way how the work would be divided among us. We will use the Scrum working method and Kanban work-flow. The working stage will be divided in 6 steps : Research, Prototype & Design, Use Case, Diagrams and Production (Documentation & Code). I will be working on the documentation and analysis part.
+
+This week’s task was to do a little bit of research about similar ideas with our PPMS and features to include in our project. I found a very nice web-page for online Erasmus-internship, which has implemented very nice the universities and companies part.. Another webpage was the virtual-internship, where a student can search for a  internship and companies can onboard dedicated interns. The group members also found them very interesting approaches. 
+> Below is the google drive link with the research
+
+[Research-Similar Ideas](https://docs.google.com/document/d/1GHWOITG6T3HgeOBS0wBqnFC6oeBV1l6l/edit?usp=sharing&ouid=116143889157109367577&rtpof=true&sd=true)
 
 
 ***
