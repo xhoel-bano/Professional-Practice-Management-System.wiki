@@ -4,15 +4,20 @@
 # Week 2 (April 06, 2022)
 
 At today's meeting, on `6 April 2022`, we talked about the project in a more detailed way. 
-One of the main topics was how the program will work and how will the work be divided.
+One of the main topics was how the program will work and how will the work be divided. The work division has been written below: 
 
--write the works down and what you were assigned-
+* Design and Diagrams
+  * To Do
+  * Analysis `i work here`
+* Prototype and Design `i also work here`
+* Documentation
+* Code `I might also work here also`
 
-One of the assignments we had was to research design and ideas regarding the project we decided on.
+One of the assignments we had for this second meeting was to research design and ideas regarding the project we decided on.
 I did some research regarding the UI and some small features that can be added.
 > Below I have attached the file that contains this research.
 
-After discussing with the group all the ideas we decided that during this coming week we will be designing the prototype and the way that the program will work. 
+After discussing with the group we choose some UI and features that can be used on the project. We still have not done a proper layout (that will be done in week 3) but we have a general idea, so we can create a small design.
 
 [Research](https://www.udrop.com/6u9g/ET-not_finished.txt)
 
