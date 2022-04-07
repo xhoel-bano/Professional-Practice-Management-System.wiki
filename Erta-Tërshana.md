@@ -6,7 +6,7 @@
 At today's meeting, on `6 April 2022`, we talked about the project in a more detailed way. 
 One of the main topics was how the program will work and how will the work be divided. The work division has been written below: 
 
-* Design and Diagrams
+* Diagrams
   * To Do
   * Analysis `i work here`
 * Prototype and Design `i also work here`
