@@ -16,5 +16,3 @@ After deciding on our project and if it would be a software or a web application
 As a first meeting, we just had some general discussion where we talked about the overall project and we also decided on a group Name. _(this can be seen on the weekly report done by our leader)_
 
 I will not be saying what name ideas I gave at this meeting since I am bad at naming but the name we decided was very cool.
-
-http://ihakrama.epoka.edu.al/mat/
