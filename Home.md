@@ -29,5 +29,5 @@ What we concretely discussed in our first meeting:
   * We suggested various software for work organization and group communication means that we had used before and felt very comfortable working with them. We mentioned WhatsApp, Slack, Asana, Trello, and Drive. In the end, we decided to choose the appropriate software next week, after we would have chosen our final work method and flow methodologies.
 
 * Next Stage: Research
-Group 1: Drini, Gentian, Sara - Features & Implementations Research
-Group 2: Erta, Anteo, Ajla - UI & Design Research
+* * Group 1: Drini, Gentian, Sara - Features & Implementations Research
+* * Group 2: Erta, Anteo, Ajla - UI & Design Research
