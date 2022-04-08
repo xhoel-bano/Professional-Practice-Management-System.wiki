@@ -31,3 +31,4 @@ What we concretely discussed in our first meeting:
 * Next Stage: Research
   * Group 1: Drini, Gentian, Sara - Features & Implementations Research
   * Group 2: Erta, Anteo, Ajla - UI & Design Research
+  * Xhoel - Decide work methodologies
