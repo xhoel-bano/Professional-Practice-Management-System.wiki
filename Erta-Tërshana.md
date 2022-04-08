@@ -8,8 +8,8 @@ One of the main topics was how the program will work and how will the work be di
 
 * Diagrams
   * To Do
-  * Analysis `i work here`
-* Prototype and Design `i also work here`
+  * Analysis `I work here`
+* Prototype and Design `I also work here`
 * Documentation
 * Code `I might also work here also`
 
