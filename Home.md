@@ -1,4 +1,8 @@
+# Week 2 (April 6, 2022)
 
+
+
+***
 
 # Week 1 (March 30, 2022)
 **First group meeting, breaking the ice!**
