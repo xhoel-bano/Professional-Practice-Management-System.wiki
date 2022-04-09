@@ -1,6 +1,74 @@
 # Week 2 (April 06, 2022)
-**hi**
+**Let's get to work!**
 
+I started the meeting as a leader by giving the opportunity to each of my friends to present the research done for the first phase of the project which was Research. I presented the team with the work methodology I choose and based on that we selected the appropriate tools and software to organize it. Also, I defined the working stages and flow. As a leader, I choose a way to incorporate all my friends into all stages by creating small working groups, each group with one representative (L), based on the workflow of each stage. Furthermore, explained an idea about the “flow” of our project )PPMS).
+
+Decisions Made:
+
+**1.  Work Methodology**	
+* Work Methodology: Scrumban
+  * Work-method -> Scrum
+  * Work-flow -> Kanban
+* Software & Tools to organize our work
+  * Asana
+  * GitHub
+  * Google Drive
+  * WhatsApp
+
+
+**2. Work Organization**
+* Working Stages
+1. Research
+2. Prototype & Use Cases
+3. Review step 2 & Requirements
+4. Finalize steps 2 & 3
+5. Diagrams
+6. Production
+
+* Work-Flow 
+  * ToDo (Design & Diagrams)
+    * Gentian (L)
+    * Drini
+    * Ajla
+
+  * Analysis & Review
+    * Anteo (L)
+    * Sara
+    * Erta
+    * Xhoel
+
+  * Prototype
+    * Erta (L)
+    * Xhoel
+
+  * Documentation
+    * Sara (L)
+    * Ajla
+
+  * Code
+    * Xhoel (L)
+    * Erta
+    * Drini
+
+**3. Project Idea "flow"**
+
+**University**: registers in our platform, log in, assign a professor to each class created, assign a career office representative,
+
+**Career office representative**: login, access job & internship opportunities, download them as a pdf so he can share them through email.
+
+**PPMS Professor**: login, create classes, inserts emails of students in the class created, access students' profile, accesses students' practice contracts, keep track of student practice documentation
+
+**Student**: registers in our platform, log in, creates his profile, edits his profile, accesses his professional practice class, accesses job & internship opportunities, applies to them, reaches agreement with the business, keeps up with practice documentation, after ending professional practice course can access all the job & internship opportunities.
+
+**Businesses**: register in our platform, log in, creates job & internship opportunities and shares them, access students' profile, make agreements with students “sign contract”, access and complete students' professional practice documentation
+
+**Admin**: login, access universities, access student's profile, access businesses (for all of them Add, Remove, Edit).
+
+
+* I assigned the roles to each of my friends for the next stage: Prototype & Use Cases 
+  * Group 1: Erta (L), Anteo, Xhoel – design prototypes based on the project idea “flow”.
+  * Group 2: Gentian (L), Drini, Ajla– create and design first use cases based on the project idea “flow”.
+  * Group 3: Sara (L) – as the documentation representative must research and keep track of the Requirements Specification Document (Template).
 
 ***
 
