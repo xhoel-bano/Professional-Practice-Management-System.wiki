@@ -73,7 +73,7 @@ Decisions Made:
 ***
 
 # Week 1 (March 30, 2022)
-**First group meeting, breaking the ice!**
+**Breaking the ice!**
 
 We introduce ourselves to each other and made a discussion about the project and the expectations that we had about it. The group seemed very optimistic and eager to work and most important to learn and adapt the knowledge.
 What we concretely discussed in our first meeting:
