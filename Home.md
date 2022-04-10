@@ -3,6 +3,8 @@
 
 Started by presenting the research done by each member for the first phase of the project which was research. We choose our work methodology and based on that we selected the appropriate tools and software to organize it. Also, define the working stages and flow. As a leader, I choose a way to incorporate all my friends into all stages by creating small working groups, each group with one representative (L), based on the workflow of each stage. Furthermore, brainstorm about the “flow” of our project idea (PPMS).
 
+Research Results: https://drive.google.com/drive/folders/1LSkz1gZ7F90NZBVH3PF2IElfWs2BQvFS
+
 Decisions Made:
 
 **1.  Work Methodology**	
