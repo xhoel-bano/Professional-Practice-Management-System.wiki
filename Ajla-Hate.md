@@ -1,3 +1,6 @@
+# Week 2 - 06 April 2022
+
+
 # Week 1 - 30 March 2022
 
 Our first group meeting was held on Wednesday , at the school cantina . We firstly presented ourselves and started generally talking about our personal ideas about the project . The team leader guided us explaining his responsibilities and all of our duties as team members.
