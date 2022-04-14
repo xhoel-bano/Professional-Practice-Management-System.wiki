@@ -1,3 +1,9 @@
+#Week 3   13 04 2022
+
+We had another meeting where we talked about the Use case that me Ajla and Drini worked on. I explained along side our leader to some of the other members how parts of out project will worked since they had a little difficulty understanding our idea. Me and Xhoel had a clash about another part of our project since we both had different oppinions about how it would work and we both thought our ideas were better.
+
+***
+
 # Week 2 - 06/04/2022
 
 We had our second meeting on Wednesday again. Here we shared the result of our research and gave different ideas that we came up with. The leader showed us how he planned us to move on in the future, how to split the tasks between us and we gave our thoughts if that would work or how to change it. We also talked about some ideas that we could or could not implement despite how nice they were.
