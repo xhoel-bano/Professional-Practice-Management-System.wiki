@@ -1,7 +1,6 @@
 # Week 2 - 06 April 2022
 
 We started our second meeting by presenting in front of our team mates the individual work that were assigned last week to each of us. 
-
 Personally I was assigned the UI implementation research .
 
 After one week of working on that , i shared with others my best implementation researches that in my opinion were best to be taking as examples for our project.
