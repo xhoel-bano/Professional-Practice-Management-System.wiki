@@ -1,4 +1,7 @@
 # Week 3 
+In this meeting, we talked about the use cases and the prototypes that we are going to use for our project.
+Everyone presented their ideas and ,...
+
 ***
 
 # Week 2 (April 06, 2022)
