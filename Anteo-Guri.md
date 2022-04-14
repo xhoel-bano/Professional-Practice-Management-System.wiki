@@ -1,3 +1,19 @@
+# Week 2 (April 06, 2022)
+In the second week's meeting we got into the project details and separated the work load.
+We separated the work into 4 main categories:
+1-Diagrams
+    *To do
+    *Analysis
+2-Prototype and Design 
+3-Documentation
+4-Code
+
+I will be working on diagram analysis and prototype.
+My assignment for the second week was to research implementation of UI from similar websites.
+I discussed with the team members for some possible UI and features we would implement in our project. 
+Here is a link of my initial research about similar implementations:
+https://docs.google.com/document/d/1x6MAVdAIOCZQZ_0Es4OYTw9t0ZWS1QVL/edit?usp=sharing&ouid=107691155836345154901&rtpof=true&sd=true.
+***
 # Week 1 - 30 March 2022
 In the first meeting we shared different ideas we came up for the project.
 I proposed a company management system, where a company managed their employees.
