@@ -1,5 +1,50 @@
 # Week 2 - 06 April 2022
 
+We started our second meeting by presenting in front of our team mates the individual work that were assigned last week to each of us. 
+Personally I was assigned the UI implementation research .
+After one week of working on that , i shared with others my best implementation researches that in my opinion were best to be taking as examples for our project.
+Once that all presentations were finished , our team leader explained us Work Methodology that it would be : "Scrumban" and Work-method "Scrum" ,
+Work-flow "Kanban"  .
+Together we discussed the working stages which looks like below :
+
+1) Research
+2) Prototype & Use Cases
+3) Review step 2 & Requirements
+4) Finalize step 2 & 3
+5) Diagrams
+6) Production: 
+- Documentation
+- Code
+
+Work-Flow would be like below , and this is how our team leader organized tasks between us . 
+Once we formed our little subgroups we started working between us and in this way the work was much more organized.
+
+ToDo (Design & Diagrams)
+Gentian (L)
+Drini
+Ajla
+
+Analysis & Review
+	Anteo (L)
+	Sara
+	Erta
+	Xhoel
+
+Prototype
+	Erta (L)
+	Xhoel
+
+Documentation
+	Sara (L)
+	Ajla
+
+Code
+	Xhoel (L)
+	Erta
+	Drini
+	
+	
+This is all what we discussed in our second meeting.
 
 # Week 1 - 30 March 2022
 
