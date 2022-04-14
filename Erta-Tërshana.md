@@ -1,6 +1,10 @@
-# Week 3 
+# Week 3 (April 13, 2022)
+
 In this meeting, we talked about the use cases and the prototypes that we are going to use for our project.
-Everyone presented their ideas and ,...
+In the week prior we were separated into a few inner groups, and every group had its own job. I and my friend Anteo had to work on the prototype. Both of us had different ideas but in the end, we managed to come to a similar conclusion in today's meeting.
+After presenting everyone's ideas and workflows, and having a small constructive "debate"  we came to a few conclusions on how everything is going to flow.
+I did not present much today since it was a team talk, but I have drawn a small prototype that might be used on the final indea.
+(too be continued) 
 
 ***
 
