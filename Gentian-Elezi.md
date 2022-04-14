@@ -1,4 +1,4 @@
-#Week 3   13 04 2022
+# Week 3   13 04 2022
 
 We had another meeting where we talked about the Use case that me Ajla and Drini worked on. I explained along side our leader to some of the other members how parts of out project will worked since they had a little difficulty understanding our idea. Me and Xhoel had a clash about another part of our project since we both had different oppinions about how it would work and we both thought our ideas were better.
 
