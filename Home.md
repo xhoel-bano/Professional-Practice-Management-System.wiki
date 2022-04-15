@@ -25,7 +25,6 @@ Results can be seen here: https://github.com/xhoelbano/Professional-Practice-Man
   * Review & Finalize the UseCase diagram. – Xhoel, Anteo
   * Combine work and form the first draft of the Requirements Specification Document. – Sara
 
-
 ***
 
 # Week 2 (April 06, 2022)
