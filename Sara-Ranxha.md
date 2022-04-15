@@ -6,6 +6,8 @@ This week’s task was to do a little bit of research about similar ideas with o
 
 [Research-Similar Ideas](https://docs.google.com/document/d/1GHWOITG6T3HgeOBS0wBqnFC6oeBV1l6l/edit?usp=sharing&ouid=116143889157109367577&rtpof=true&sd=true)
 
+Also, our lider divided the work among the group. My work for the next week is the analaysis of Requirements Specification Documentation Template. I was asigned as the documentation representative.
+
 
 ***
 
