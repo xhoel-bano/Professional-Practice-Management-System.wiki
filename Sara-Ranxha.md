@@ -21,4 +21,4 @@ Today, was our first meeting with the group. I have met most of the members duri
   * Bit7
 With most of the votes, the winner was announced Bit7.
 
-
+My next week task is to do a little bit of research about similar ideas with our PPMS and features to include in our project. 
