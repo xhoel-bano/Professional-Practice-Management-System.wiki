@@ -27,6 +27,7 @@ I did some research regarding the UI and some small features that can be added.
 After discussing with the group we choose some UI and features that can be used on the project. We still have not done a proper layout (that will be done in week 3) but we have a general idea, so we can create a small design.
 
 After today's meeting, we also decided on next weeks work. I was assigned on creating a small prototype with one of my friends Anteo. This prototypewould include what we talked on today's meeting. 
+
 [Research](https://www.udrop.com/6u9g/ET-not_finished.txt)
 
 ***
