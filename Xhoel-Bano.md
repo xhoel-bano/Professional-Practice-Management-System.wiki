@@ -2,6 +2,7 @@
 **Deep Dive into requirements**
 
 * Topics Discussed:
+
 I started the meeting as a leader by giving the opportunity to each of my friends to present the research done for the second phase of the project which was UseCase Design. Each of my friends explained in detail their work and I keep notes. As for the next week, I will be analyzing their work and creating a final result of the UseCases.
 
 
