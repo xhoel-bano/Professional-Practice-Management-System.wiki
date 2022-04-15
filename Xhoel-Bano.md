@@ -8,6 +8,7 @@ I started the meeting as a leader by giving the opportunity to each of my friend
 
 **After discussing the next phase with all the group members I separated the work:**
 * Next Stage: Requirements Specification Document - Draft 1
+
   * Work-based on the Requirements Specification Document:
     * Executive Summary - Xhoel
     * Product /Service Description - Xhoel
