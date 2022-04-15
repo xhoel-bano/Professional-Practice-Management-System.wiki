@@ -1,3 +1,24 @@
+# Week 3 (April 13, 2022)
+**Deep Dive into requirements**
+
+* Topics Discussed:
+I started the meeting as a leader by giving the opportunity to each of my friends to present the research done for the second phase of the project which was UseCase Design. Each of my friends explained in detail their work and I keep notes. As for the next week, I will be analyzing their work and creating a final result of the UseCases.
+
+
+**After discussing the next phase with all the group members I separated the work:**
+* Next Stage: Requirements Specification Document - Draft 1
+  * Work-based on the Requirements Specification Document:
+    * Executive Summary - Xhoel
+    * Product /Service Description - Xhoel
+    * Functional Requirements - Erta
+    * Non-Functional Requirements - Xhoel
+    * User Scenarios – Sara (L), Anteo
+    * Use Case Extended – Gentian (L), Ajla, Drini
+  * Review & Finalize the UseCase diagram. – Xhoel, Anteo
+  * Combine work and form the first draft of the Requirements Specification Document. – Sara
+
+***
+
 # Week 2 (April 06, 2022)
 **Let's get to work!**
 
