@@ -10,7 +10,7 @@
 * Decisions Made:
 1. Erta (L) and Anteo worked and created some prototypes/mockups based on the idea flow. Erta created some detailed sketches while Anteo used his previous research on “Same topic ideas” and put screenshots of them to build our flow.
 Results can be seen here: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/Prototypes%20-%20Draft%201
-2. Gentian (L), Ajla, and Drini worked and created the first draft of the use case based on the idea flow. Gentian as the task leader separated the workload so each friend thinks and creates a use case for one of the actors. Then Gentian combined all the use cases to create the full view. Results of the first draft of the use case can be seen here: https://github.com/xhoelbano/Professional-Practice-ManagementSystem/tree/main/UseCase%20-%20Draft%201
+2. Gentian (L), Ajla, and Drini worked and created the first draft of the use case based on the idea flow. Gentian as the task leader separated the workload so each friend thinks and creates a use case for one of the actors. Then Gentian combined all the use cases to create the full view. Results of the first draft of the use case can be seen here: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/UseCase%20-%20Draft%201
 3. Sara as the documentation representative presented to us the first work (topics) to do in order to complete the first draft of the Requirements Specification Document.
 4. Work separated into small groups:
 
