@@ -1,10 +1,23 @@
+# Week 4 (April 20, 2022)
+
+***
+
 # Week 3 (April 13, 2022)
 
-In this meeting, we talked about the use cases and the prototypes that we are going to use for our project.
-In the week prior we were separated into a few inner groups, and every group had its own job. I and my friend Anteo had to work on the prototype. Both of us had different ideas but in the end, we managed to come to a similar conclusion in today's meeting.
-After presenting everyone's ideas and workflows, and having a small constructive "debate"  we came to a few conclusions on how everything is going to flow.
-I did not present much today since it was a team talk, but I have drawn a small prototype that might be used on the final indea.
-(too be continued) 
+In this meeting, we reviewed the use cases and prototypes we had to prepare for this week.
+In the week prior we were separated into a few inner groups, and every group had its own job:
+* Use cases 
+* Documentation 
+* Prototype
+
+I and my friend Anteo had to work on the prototype. Both of us had prepared two different types of prototypes, so we could see the project from different perspectives and have a better understanding of what was a necessity and what was not. Below I have attached the prototype I created.
+
+[`Prototype`](https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Prototypes%20-%20Draft%201/Erta%20Tershana%20Week3%20Prototype.pdf)
+
+After everyone had presented their individual / mini-group work, we had a small constructive debate which helped us all understand the workflow of the project in a better way and grasp its functionality even better. We were given our work for **Week 4**. 
+
+I was assigned the Functionality Requirements. Which includes a function of the web application or its components, where the function is described as a specification of behavior between inputs and outputs.
+
 
 ***
 
@@ -26,7 +39,8 @@ I did some research regarding the UI and some small features that can be added.
 
 After discussing with the group we choose some UI and features that can be used on the project. We still have not done a proper layout (that will be done in week 3) but we have a general idea, so we can create a small design.
 
-After today's meeting, we also decided on next weeks work. I was assigned on creating a small prototype with one of my friends Anteo. This prototypewould include what we talked on today's meeting. 
+After today's meeting, we also decided on next week's work. 
+I was assigned on creating a small prototype with one of my friends Anteo. This prototype would include what we talked on today's meeting. 
 
 [Research](https://www.udrop.com/6u9g/ET-not_finished.txt)
 
