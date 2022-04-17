@@ -1,13 +1,15 @@
 # Week 4
 ***
 
-# Week 3 -April 13, 2022
-This meeting we saw again the use case and prototypes that we were assigned for this week. I was part of Use Case group with Ajla and Gentian.
-Each one of us had to do a part of the job and in the end to connect it as a single one . I did the part related to the business and university. Build the steps of use case of each and connected to main one . 
-The task for the 4th week is related to Use case Extended .
+# Week 3 - April 13, 2022
+In this meeting, we discussed the work done throughout the week about the Use Case diagrams and Prototypes. We delivered the first draft and explained the work that we were assigned for this week. I was teamed up for the work this week with Ajla and Gentian. Gentian as the leader of our team delivered me the work to do. Each of us had to do individual use cases for each actor and in the end, we would connect them as a single one. My work consisted of creating the Use Case diagrams related to the Business and University.
+We also discussed the work to do for the next week. I would be teamed again with Ajla and Gentian. The task for the 4th week would be related to think and create the Use Case Extended tables based on the final draft of our Use Case diagram.
+
+My final work for this week can be seen here: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/UseCase%20-%20Draft%201
+
 ***
 
-# Week 2 -April 06, 2022
+# Week 2 - April 06, 2022
 Today, we discussed the project and how the work will be separated between us. 
 We choose:  
 * Work Methodology: Scrumban
@@ -22,9 +24,6 @@ The occupation for this week was to do research about the design and features re
 [Research](https://docs.google.com/document/d/1wKbpAOopAgJpARvcOCGkEKizXrDPWPBw/edit)
 
 The task for the 3rd week is to build diagrams of use cases. To provide a summary of functions that the product will perform, functions should be organized in a way such that the customer to understand them easily.  
-
-
-
 
 ***
 
