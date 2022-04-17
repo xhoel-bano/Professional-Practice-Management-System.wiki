@@ -1,4 +1,7 @@
-# Week 3
+# Week 3 -April 13, 2022
+This meeting we saw again the use case and prototypes that we were assigned for this week. I was part of Use Case group with Ajla and Gentian.
+Each one of us had to do a part of the job and in the end to connect it as a single one . I did the part related to the business and university. Build the steps of use case of each and connected to main one . 
+The task for the 4th week is related to Use case Extended .
 ***
 
 # Week 2 -April 06, 2022
