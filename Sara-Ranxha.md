@@ -4,11 +4,12 @@ Today, was our weekly meeting. We discussed about the work that had done each of
 * Use Cases Extended
 * User Scenarios
 * Functional Requirement
+
 This week I was teamed up with Anteo. We had to write the user scenarios based on the use cases. The division of the work was done in this way :
 * Anteo Guri : Admin, Business & Career Office Scenarios
 * Sara Ranxha(me) : General User, PP Professor & University Scenarios
 
-This is our work:
+>This is our work:
 [User Scenarios - Sara & Anteo](https://docs.google.com/document/d/15MuxG0mn_6rGJPKuTJAHQLvm4oEoD2bBcR_r4TG7Qq0/edit)
 
 The lider assigned us the task for the next week: ...(To be continued) 
