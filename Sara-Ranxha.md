@@ -9,10 +9,12 @@ This week I was teamed up with Anteo. We had to write the user scenarios based o
 * Anteo Guri : Admin, Business & Career Office Scenarios
 * Sara Ranxha(me) : General User, PP Professor & University Scenarios
 
->This is our work:
+>This is our work :
 [User Scenarios - Sara & Anteo](https://docs.google.com/document/d/15MuxG0mn_6rGJPKuTJAHQLvm4oEoD2bBcR_r4TG7Qq0/edit)
 
-The lider assigned us the task for the next week: ...(To be continued) 
+The lider assigned us the task for the next week: 
+
+> (To be continued) 
 
 
 
