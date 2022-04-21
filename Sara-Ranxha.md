@@ -1,3 +1,11 @@
+# Week 3 (13 April, 2022)
+We had our weekly meeting on April 13. We were seperated into groups with 2 or 3 members. We reviewed the work done by each member, which consisted on : Project Prototype, Use Cases and Documentation. My task for this week was to do an analysis for the requirements documentation. I told my group which were some of the key points that we should be focused in our requirements documentation.  
+
+For the third week, I was assigned the User Scenarios, together with Anteo. Also by the end of next week (April 22), I should combine our work and form the First Draft of Requirements Specification doc.
+
+
+***
+
 # Week 2 (6 April, 2022)
 Today, we discussed about the way how the work would be divided among us. We will use the Scrum working method and Kanban work-flow. The working stage will be divided in 6 steps : Research, Prototype & Design, Use Case, Diagrams and Production (Documentation & Code). I will be working on the documentation and analysis part.
 
