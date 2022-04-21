@@ -1,11 +1,12 @@
 # Week 4 (20 April, 2022)
 Today, was our weekly meeting. We discussed about the work that had done each of the small groups:
- *Use Cases Extended
- *User Scenarios
- *Functional Requirement
+
+* Use Cases Extended
+* User Scenarios
+* Functional Requirement
 This week I was teamed up with Anteo. We had to write the user scenarios based on the use cases. The division of the work was done in this way :
- *Anteo Guri : Admin, Business & Career Office Scenarios
- *Sara Ranxha(me) : General User, PP Professor & University Scenarios
+* Anteo Guri : Admin, Business & Career Office Scenarios
+* Sara Ranxha(me) : General User, PP Professor & University Scenarios
 
 This is our work:
 [User Scenarios - Sara & Anteo](https://docs.google.com/document/d/15MuxG0mn_6rGJPKuTJAHQLvm4oEoD2bBcR_r4TG7Qq0/edit)
