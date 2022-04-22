@@ -1,3 +1,14 @@
+# Week 2 (April 13, 2022)
+For this week we had to prepare and review use cases, documentation, prototype.
+I was assigned to work on the prototype, Erta was assigned the same task so we could have different
+approaches on the project.
+Here is the link to my work:
+https://drive.google.com/file/d/1ObQArcetv58fpKCIkLirEAyDkk5564iA/view?usp=sharing
+After we finished presenting all the works we had a discussion about our work and the general flow of which the project was headed.
+For week 4 I was assigned to work on user scenarios which include all the scenarios a user might have to go through.
+
+
+***
 # Week 2 (April 06, 2022)
 In the second week's meeting we got into the project details and separated the work load.
 We separated the work into 4 main categories:
