@@ -1,4 +1,4 @@
-# Week 2 (April 13, 2022)
+# Week 3 (April 13, 2022)
 For this week we had to prepare and review use cases, documentation, prototype.
 I was assigned to work on the prototype, Erta was assigned the same task so we could have different
 approaches on the project.
