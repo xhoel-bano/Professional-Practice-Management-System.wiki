@@ -1,4 +1,26 @@
 # Week 3 - 13 April 2022
+
+In our third meeting we talked about our tasks .All the team was seperated in three subgroups each with different tasks .
+My teammates were Gentian and Drini , and we all worked all the week long for our research topic which was : UseCase.
+There were almost 30 , and we share it between us to organize the work and to learn from each other .In the day of meeting we presented our work while discussing with other teammates what could be improved.
+In this way we could have a better representation of the work that we would have next week .
+Second part of our meeting was the division of tasks by our leader for all the members of our group .
+Our subgroup was assigned : UseCase Extended. 
+
+Tasks that our leader assigned us in Asana were these : 
+
+Tasks Assigned:
+1. Work based on the Requirements Specification Document:
+Executive Summary - Xhoel
+Product /Service Description - Xhoel
+Functional Requirements - Erta
+Non-Functional Requirements - Xhoel
+User Scenarios – Sara (L), Anteo
+Use Case Extended – Gentian (L), Ajla, Drini
+2. Review & Finalize the UseCase diagram. – Xhoel, Anteo
+3. Combine work and form the first draft of the Requirements
+Specification Document. – Sara
+
 # Week 2 - 06 April 2022
 
 We started our second meeting by presenting in front of our team mates the individual work that were assigned last week to each of us. 
