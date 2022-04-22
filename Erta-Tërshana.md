@@ -1,4 +1,27 @@
+# Week 5 (April 27, 2022)
+
+***
+
 # Week 4 (April 20, 2022)
+
+During today's meeting we talked about our assigned jobs and _new functionalities we can add to our project._
+
+Everyone had finished their assigned job and explained their new ideas and asked questions regarding the project, which made it a very fruitful meeting.
+I explained in detail my job which was writing Functional requirements.
+Functional requirements are functions that the system makes in the back end.
+Below I have attached the functional requirements.
+
+[`Requirements`](https://docs.google.com/spreadsheets/d/1AOjUs84Lb6pZQVLUi9rawR7jkLHTbNyM/edit?usp=sharing&ouid=116922362351585129540&rtpof=true&sd=true)
+
+After finishing the meeting we talked about our future jobs in the project.
+Below I have attached the list and in which ones I am participating.
+
+Analyze work done in the previous week:
+
+* User Scenarios - Drini
+* Use Case – Anteo
+* Functional Requirements – Xhoel
+* Non-functional – Me
 
 ***
 
