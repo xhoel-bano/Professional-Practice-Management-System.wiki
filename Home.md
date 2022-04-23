@@ -26,6 +26,10 @@
     * Product /Service Description – Xhoel
     * Functional Requirements - Erta
     * Non-Functional Requirements - Xhoel
+    * Create Draft 1 of the digital prototype – Ajla
+    * Phase 1 Activity & Swimlane diagrams research – Gentian
+    * Phase 1 State diagrams research – Sara
+
     * User Scenarios – Sara (L), Anteo
     * Use Case Extended – Gentian (L), Ajla, Drini
 
