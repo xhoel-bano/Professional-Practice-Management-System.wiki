@@ -1,3 +1,41 @@
+# Week 4 (April 20, 2022)
+**If the user does this...then...**
+* Topics Discussed:
+1. Completed the first draft of the Requirements Specification Document. 
+2. Discussed the next stage which will be mainly focused on completing the second draft of the Requirements Specification Document. Analyze the work done. Separated the workload into small groups.
+
+* Decisions Made:
+1. Completed the first draft of the Requirements Specification Document. After working during the week we discussed the following topics:
+    * Executive Summary – Xhoel
+    * Product /Service Description – Xhoel
+    * Functional Requirements - Erta
+    * Non-Functional Requirements - Xhoel
+    * User Scenarios – Sara (L), Anteo
+    * Use Case Extended – Gentian (L), Ajla, Drini
+
+2. Work separated to small groups:
+* Analyze work done in the previous week:
+    * Finalize Idea Flow   - Xhoel
+    * User Scenarios - Drini
+    * Use Case – Anteo
+    * Functional Requirements – Xhoel
+    * Non-functional – Erta
+
+* After analyzing the work done to implement new changes Work 1st week:
+    * Executive Summary – Xhoel
+    * Product /Service Description – Xhoel
+    * Functional Requirements - Erta
+    * Non-Functional Requirements - Xhoel
+    * User Scenarios – Sara (L), Anteo
+    * Use Case Extended – Gentian (L), Ajla, Drini
+
+* Work for two weeks:
+    * Data Flow Diagram - Xhoel
+    * Activity & Swimlane Diagram – Gentian, Drini, Ajla
+    * State Diagram – Erta, Sara, Anteo
+
+***
+
 # Week 3 (April 13, 2022)
 **Deep Dive into requirements**
 
