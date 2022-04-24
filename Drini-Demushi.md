@@ -15,7 +15,16 @@ In this meeting , each one of us presented their work assigned . My team was the
 9.	View Profile
 	a.	Edit Profile
 10.	Create Job/Internship announcements
-	a.	Edit/Remove announcements
+	a.	Edit/Remove announcements 
+
+After finishing the presentation we had some discussion and talked about new tasks , the work will be divided in this way  : 
+Analyze work done in the previous week:
+
+User Scenarios - Me 
+Use Case – Anteo
+Functional Requirements – Xhoel
+Non-functional – Erta . 
+ 
 
 ***
 
