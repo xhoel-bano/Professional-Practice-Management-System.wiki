@@ -1,4 +1,22 @@
-# Week 4
+# Week 4 - April 20, 2022
+In this meeting , each one of us presented their work assigned . My team was the same as the week before , we had to deal with the Use Case Extended . Job was divided and based on the Use Cases we had to complete the task . I did the table of each Use Case below .Explaining in details the  Section of :
+ Summary , Actor , Description , Pre and post condition .
+ 1.	Register with verification
+2.	Register without verification
+3.	Account Verification 
+4.	Login
+5.	View all registered Universities
+	a.	Edit/Remove University
+6.	View all registered Businesses
+	a.	Edit/Remove business
+7.	View all registered Users
+	a.	Edit/Remove User
+8.	Logout
+9.	View Profile
+	a.	Edit Profile
+10.	Create Job/Internship announcements
+	a.	Edit/Remove announcements
+
 ***
 
 # Week 3 - April 13, 2022
