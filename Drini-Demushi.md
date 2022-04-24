@@ -16,6 +16,8 @@ In this meeting , each one of us presented their work assigned . My team was the
 	a.	Edit Profile
 10.	Create Job/Internship announcements
 	a.	Edit/Remove announcements 
+[Use Case Extended ](https://docs.google.com/document/d/1chZkM96ibFU2JQANWMDBhIBFzt1A2kSF/edit?rtpof=true)
+
 
 After finishing the presentation we had some discussion and talked about new tasks , the work will be divided in this way  : 
 Analyze work done in the previous week:
