@@ -30,9 +30,6 @@
     * Phase 1 Activity & Swimlane diagrams research – Gentian
     * Phase 1 State diagrams research – Sara
 
-    * User Scenarios – Sara (L), Anteo
-    * Use Case Extended – Gentian (L), Ajla, Drini
-
 * Work for two weeks:
     * Data Flow Diagram - Xhoel
     * Activity & Swimlane Diagram – Gentian, Drini, Ajla
