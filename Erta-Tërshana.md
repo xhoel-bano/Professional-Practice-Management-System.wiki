@@ -1,4 +1,23 @@
-# Week 5 (April 27, 2022)
+# Week 6 (May 4, 2022)
+
+***
+
+# Week 5 (April 27, 2022) -not finished-
+
+During today's meeting, we talked about the work that was assigned to us during the previews week. 
+
+The work was mostly _review orientated_, and the _visualization of the prototype_ was based on the use-cases that were done by our group members.
+During the review period, we talked about what we could add or remove from different parts of requirements, cases, etc.
+In my case, I reviewed the non-functional requirements of the project.
+
+**Xhoel** had done a great job describing them and including what he thought would be most fitting in this section, so I did not edit much except for some small words and doing some rephrasing. 
+While regarding the prototype, we have yet to finish it because some functionalities and requirements need to be revisited. Non the less below I have attached a link that would lead to the visual prototype.
+
+After finishing the meeting, and concluding this week's workflow and performance we were rementioned next week's assignments. 
+
+* Data Flow Diagram - Xhoel
+* Activity & Swimlane Diagram – Gentian, Drini, Ajla
+* State Diagram – Me, Sara, Anteo 
 
 ***
 
@@ -23,6 +42,7 @@ Analyze work done in the previous week:
 * Functional Requirements – Xhoel
 * Non-functional – Me
 
+Except for the work that I have mentioned above, I was also assigned on doing the visual prototype, based on the use cases. I will be working on this prototype with my friend Ajla, and the results will be shown on the upcoming meeting. 
 ***
 
 # Week 3 (April 13, 2022)
