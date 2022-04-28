@@ -6,14 +6,17 @@
 
 During today's meeting, we talked about the work that was assigned to us during the previews week. 
 
-The work was mostly _review orientated_, and the _visualization of the prototype_ was based on the use-cases that were done by our group members.
+My work was mostly _review orientated_, and the _visualization of the prototype. The prototype was based on the use-cases that were done by our group members in the prior weeks.
 During the review period, we talked about what we could add or remove from different parts of requirements, cases, etc.
 In my case, I reviewed the non-functional requirements of the project.
 
 **Xhoel** had done a great job describing them and including what he thought would be most fitting in this section, so I did not edit much except for some small words and doing some rephrasing. 
-While regarding the prototype, we have yet to finish it because some functionalities and requirements need to be revisited. Non the less below I have attached a link that would lead to the visual prototype.
 
-After finishing the meeting, and concluding this week's workflow and performance we were rementioned next week's assignments. 
+Regarding the prototype, we have yet to finish it because some functionalities and requirements need to be revisited and looked through more.
+However, I have attached a link that would lead to the visual prototype.
+                      [`Prototype`](https://www.figma.com/file/6DN5kljdtKu4ig2awFpEdp/LES-GO?node-id=0%3A1)
+
+After finishing the meeting, and concluding this week's workflow and performance we were rementioned next week's assignments, which was given to us by our leader. 
 
 * Data Flow Diagram - Xhoel
 * Activity & Swimlane Diagram – Gentian, Drini, Ajla
@@ -26,8 +29,10 @@ After finishing the meeting, and concluding this week's workflow and performance
 During today's meeting we talked about our assigned jobs and _new functionalities we can add to our project._
 
 Everyone had finished their assigned job and explained their new ideas and asked questions regarding the project, which made it a very fruitful meeting.
-I explained in detail my job which was writing Functional requirements.
+This meeting was regarding the first draft of the Requirements Specification Document.
+I explained a few functionality requirements _the most important ones_.
 Functional requirements are functions that the system makes in the back end.
+
 Below I have attached the functional requirements.
 
 [`Requirements`](https://docs.google.com/spreadsheets/d/1AOjUs84Lb6pZQVLUi9rawR7jkLHTbNyM/edit?usp=sharing&ouid=116922362351585129540&rtpof=true&sd=true)
@@ -35,7 +40,7 @@ Below I have attached the functional requirements.
 After finishing the meeting we talked about our future jobs in the project.
 Below I have attached the list and in which ones I am participating.
 
-Analyze work done in the previous week:
+Now we will be focusing on the second phase which is related to the second draft.We have to analyze work done in the previous week and re-make changes:
 
 * User Scenarios - Drini
 * Use Case – Anteo
