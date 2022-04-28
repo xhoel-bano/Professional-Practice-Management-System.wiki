@@ -1,5 +1,18 @@
 # Week 4 - 20 April 2022
 
+After discussing all week for use cases we finally finished a extended version of our use cases called :Use Case Extended.
+My and my team (Drini and Gentian) explained the work to other members of the group. 
+We discussed some uncleared things about our work and then we get clarified .
+All mini groups presented their work to the team . 
+As long as all the presentations were over , our teamleader started talking about the project flow and what would be the next steps .
+The task assigned for the week were :
+ii.	User Scenarios - Drini
+iii.	Use Case – Anteo
+iv.	Functional Requirements – Xhoel
+v.	Non-functional – Erta
+Me and Erta were assigned another task , we had to build the digital prototypes based on the previuos sketches .
+This is all we discussed this meeting .
+
 # Week 3 - 13 April 2022
 
 In our third meeting we talked about our tasks .All the team was seperated in three subgroups each with different tasks .
