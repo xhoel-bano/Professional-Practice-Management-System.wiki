@@ -6,10 +6,12 @@ We discussed some uncleared things about our work and then we get clarified .
 All mini groups presented their work to the team . 
 As long as all the presentations were over , our teamleader started talking about the project flow and what would be the next steps .
 The task assigned for the week were :
-ii.	User Scenarios - Drini
-iii.	Use Case – Anteo
-iv.	Functional Requirements – Xhoel
-v.	Non-functional – Erta
+
+1.	User Scenarios - Drini
+2.	Use Case – Anteo
+3.	Functional Requirements – Xhoel
+4.	Non-functional – Erta
+
 Me and Erta were assigned another task , we had to build the digital prototypes based on the previuos sketches .
 This is all we discussed this meeting .
 
