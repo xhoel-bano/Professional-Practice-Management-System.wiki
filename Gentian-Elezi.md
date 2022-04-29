@@ -1,9 +1,14 @@
-# Week 4  - 20/04/2022
+# Week 5  - 27/04/2022
 
-This week i worked with 2 other members of my team  on Use case Extended. I took the use cases and seperated among us 3 and then after they finished i checked them and uploaded in the drive. While working i found out some problems in the use cases that we had made and during the meeting I told my team about them and we discused some possible solutions. 
+This week I was given the task of researching and working on Activity Diagrams and Swimlanes Diagrams. I researched about them on the internet, saw examples on the internet and prepared some examples which i then discused with my group to check if they were correct.
 
 ***
 
+# Week 4  - 20/04/2022
+
+This week I worked with 2 other members of my team  on Use case Extended. I took the use cases and seperated among us 3 and then after they finished i checked them and uploaded in the drive. While working i found out some problems in the use cases that we had made and during the meeting I told my team about them and we discused some possible solutions. 
+
+***
 
 # Week 3  - 13/04/2022
 
