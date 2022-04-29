@@ -1,3 +1,13 @@
+# Week 4 (April 20, 2022)
+In today's meeting we mostly talked about our assigned jobs and new functionalities we can add to our project.
+Everyone explained their job, I was assigned to work on user scenarios together with Sara Ranxha.
+We split our job, I got to work on admin, business & career office scenarios while Sara got to work on the rest. 
+Our work: https://docs.google.com/document/d/15MuxG0mn_6rGJPKuTJAHQLvm4oEoD2bBcR_r4TG7Qq0/edit
+For the next week we decided to analyze each other's work, I was assigned to analyze Use Cases.
+
+
+
+***
 # Week 3 (April 13, 2022)
 For this week we had to prepare and review use cases, documentation, prototype.
 I was assigned to work on the prototype, Erta was assigned the same task so we could have different
