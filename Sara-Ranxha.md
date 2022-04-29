@@ -12,9 +12,9 @@ This week I was teamed up with Anteo. We had to write the user scenarios based o
 >This is our work :
 [User Scenarios - Sara & Anteo](https://docs.google.com/document/d/15MuxG0mn_6rGJPKuTJAHQLvm4oEoD2bBcR_r4TG7Qq0/edit)
 
-The lider assigned us the task for the next week: 
+The leader assigned us the task for the next week: 
 
-> (To be continued) 
+My task is to work with the state diagrams & do some examples. After my colleagues have finished the analysis of the requirements, I should update them in the documentation draft 2 Version.
 
 
 
