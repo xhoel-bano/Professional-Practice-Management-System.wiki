@@ -1,3 +1,17 @@
+# Week 5 (April 27, 2022)
+**Pair analyzing**
+
+We discussed & analyzed the first draft of the Requirements Specification Document. Every one of us had a section to analyze. I analyzed the functional requirements made by Erta. I reviewed each of them and make some changes to them related to the new changes to the main idea. Also passed all the changes made by my other friends and give them to Sara to complete the second draft of the Requirements Specification Document. I presented to the group the next stage which will be mainly focused on creating and designing the activity & swimlane diagrams, state diagrams & data flow diagrams (levels 0 & 1).
+
+*  Completed the second draft of the Requirements Specification Document: https://docs.google.com/document/d/1LvWoBRPe6dyejInhPLsFZpwuKHGEQDkJ/edit
+
+* I also made a plan for the next week, so all the group can have a better idea of what's coming next:
+    * Data Flow Diagram - Xhoel
+    * Activity & Swimlane Diagram – Gentian, Drini, Ajla
+    * State Diagram – Erta, Sara, Anteo
+
+***
+
 # Week 4 (April 20, 2022)
 **If the user does this...then...**
 
