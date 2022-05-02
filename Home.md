@@ -1,3 +1,24 @@
+# Week 5 (April 27, 2022)
+**Pair analyzing**
+* Topics Discussed:
+1. Discussed & analyzed the first draft of the Requirements Specification Document. Every one of us had a section to analyze
+2. Completed the second draft of the Requirements Specification Document.
+3. Erta & Ajla worked on a visual prototype.
+4. Discussed the next stage which will be mainly focused on creating and designing the activity & swimlane diagrams, state diagrams & data flow diagrams (levels 0 & 1).
+
+* Decisions Made:
+1. Discussed & analyzed the first draft of the Requirements Specification Document. Every one of us had a section to analyze: https://docs.google.com/document/d/1shpALdTxo9Orbrsc3jxBwVWrNvAVmXIP/edit#heading=h.gjdgxs
+2. Completed the second draft of the Requirements Specification Document: https://docs.google.com/document/d/1LvWoBRPe6dyejInhPLsFZpwuKHGEQDkJ/edit
+3. Results of the prototype: https://www.figma.com/file/6DN5kljdtKu4ig2awFpEdp/LES-GO?node-id=0%3A1
+4. Discussed the next stage which will be mainly focused on creating and designing the activity & swimlane diagrams, state diagrams & data flow diagrams (levels 0 & 1).
+
+* Work for next week:
+    * Data Flow Diagram - Xhoel
+    * Activity & Swimlane Diagram – Gentian, Drini, Ajla
+    * State Diagram – Erta, Sara, Anteo
+
+***
+
 # Week 4 (April 20, 2022)
 **If the user does this...then...**
 * Topics Discussed:
