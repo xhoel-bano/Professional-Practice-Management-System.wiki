@@ -1,4 +1,4 @@
-# Week 6  - 05/05/2022
+# Week 6  - 04/05/2022
 
 This was the second week that I was supposed to work with Activity Diagrams. Unfortunately I got sick so i did not have much opportunity to work with my task. Still I managed to finish it in time for meeting, though I had to modify them a little after it.
 
