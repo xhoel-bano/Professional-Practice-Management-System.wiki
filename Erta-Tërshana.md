@@ -1,6 +1,6 @@
 # Week 7 (May 11, 2022)
 
-                                                                    Midterms
+                                                           Midterms
 
 ***
 
