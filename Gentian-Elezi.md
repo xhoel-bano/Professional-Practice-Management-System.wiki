@@ -1,3 +1,8 @@
+# Week 6  - 05/05/2022
+
+This was the second week that I was supposed to work with Activity Diagrams. Unfortunately I got sick so i did not have much opportunity to work with my task. Still I managed to finish it in time for meeting, though I had to modify them a little after it.
+
+***
 # Week 5  - 27/04/2022
 
 This week I was given the task of researching and working on Activity Diagrams and Swimlanes Diagrams. I researched about them on the internet, saw examples on the internet and prepared some examples which i then discused with my group to check if they were correct.
