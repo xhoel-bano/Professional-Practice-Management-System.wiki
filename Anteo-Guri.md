@@ -1,3 +1,14 @@
+
+# Week 5 (April 27, 2022)
+For this week we had to review and analyze each other's previous week work. 
+I had to review the use cases done by Drini, Genti and Alja, they had done a great job,
+I just did some necessary changes to keep it up to date with the latest changes.
+
+For the next week I was assigned to work on state diagrams together with Erta and Sara.
+
+
+***
+
 # Week 4 (April 20, 2022)
 In today's meeting we mostly talked about our assigned jobs and new functionalities we can add to our project.
 Everyone explained their job, I was assigned to work on user scenarios together with Sara Ranxha.
