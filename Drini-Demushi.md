@@ -1,4 +1,11 @@
-# Week 5 
+# Week 6
+***
+
+# Week 5 - April 27, 2022
+This week we had to analyze the work done previous week . I reviewed work done by Arteo , I made some small changes and shared with my team .
+Every one presented their opinions and changes . 
+
+Work for the next week is related to Activity & Swimlane Diagram . My team is the same as the week before With Genti and Ajla .
 
 ***
 
