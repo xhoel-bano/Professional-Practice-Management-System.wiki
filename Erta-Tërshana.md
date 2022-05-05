@@ -1,8 +1,32 @@
-# Week 6 (May 4, 2022)
+# Week 7 (May 11, 2022)
+
+                                                                    Midterms
 
 ***
 
-# Week 5 (April 27, 2022) -not finished-
+# Week 6 (May 4, 2022) -not finished-
+
+This week we had to work on different diagrams, that were assigned to us by our leader. We were divided in two groups:
+
+Group one had to do Activity & Swimlane Diagrams. 
+
+_Members:_
+* Gentian
+* Drini
+* Ajla
+
+Group two had to do State Diagrams.
+
+_Members:_
+* Me
+* Sara
+* Anteo 
+
+Xhoel had to work on Data flow diagrams.
+
+***
+
+# Week 5 (April 27, 2022) 
 
 During today's meeting, we talked about the work that was assigned to us during the previews week. 
 
@@ -16,7 +40,7 @@ Regarding the prototype, we have yet to finish it because some functionalities a
 However, I have attached a link that would lead to the visual prototype.
                       [`Prototype`](https://www.figma.com/file/6DN5kljdtKu4ig2awFpEdp/LES-GO?node-id=0%3A1)
 
-After finishing the meeting, and concluding this week's workflow and performance we were rementioned next week's assignments, which was given to us by our leader. 
+After finishing the meeting, and concluding this week's workflow and performance we were rementioned next week's assignments, which were given to us by our leader. 
 
 * Data Flow Diagram - Xhoel
 * Activity & Swimlane Diagram – Gentian, Drini, Ajla
