@@ -2,10 +2,9 @@
 ***
 
 # Week 5 - April 27, 2022
-This week we had to analyze the work done previous week . I reviewed work done by Arteo , I made some small changes and shared with my team .
-Every one presented their opinions and changes . 
+This week we had to discuss & analyze the first draft of the Requirements Specification Document. Every one of us had a section to analyze. I reviewed the work done by Anteo & Sara : User Scenarios. I made some small changes and shared with my team in the google drive folder. Everyone presented their opinions and changes. We also analyzed the work done by Erta and Ajla : Visual Prototype.
 
-Work for the next week is related to Activity & Swimlane Diagram . My team is the same as the week before With Genti and Ajla .
+My work for the next week is related to Activity & Swimlane Diagram. My team mates are the same as the week before: Genti and Ajla.
 
 ***
 
