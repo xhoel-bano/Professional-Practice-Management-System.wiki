@@ -1,3 +1,17 @@
+# Week 5 (27 April, 2022)
+Today, we had our weekly meeting with the group. 
+
+We discussed and analyzed the First Draft of the Requirements Document which we did the previous week. I showed to the group, my work for this week which was to work with state diagrams and document the work done by the group in the Second Draft of the Requirements Documentation. We also analyzed the visual prototype, which Erta & Ajla have worked with this week. It was a nice job and the colors were combined perfectly. 
+
+The work for the next stage will be mainly focused on creating and designing the activity & swimlane diagrams, state diagrams & data flow diagrams (levels 0 & 1). The task were divided like this :
+
+* Data Flow Diagram - Xhoel
+* Activity & Swimlane Diagram – Gentian, Drini, Ajla
+* State Diagram – Me, Sara, Anteo 
+
+
+***
+
 # Week 4 (20 April, 2022)
 Today, was our weekly meeting. We discussed about the work that had done each of the small groups:
 
