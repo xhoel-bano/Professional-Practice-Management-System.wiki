@@ -5,7 +5,7 @@ Midterm
 ***
 
 # Week 6 - May 4, 2022
-In this meeting each one of us showed their own work , I was part of the Activity Diagram team , with Ajla and Gentian . I worked on the use cases I have been working until now . For each of the use cases built  by me I had to do the activity diagram . During the task there were some cases that were in swimlane  and concurrent activities . 
+In this meeting each one of us showed their  work , I was part of the Activity Diagram team , with Ajla and Gentian . I worked on the use cases I have been working until now . For each of the use cases built  by me I had to do the activity diagram . During the task there were some cases that were in swimlane  and concurrent activities . 
 The job for the next week is to deal with sequence diagrams in the same team as the weeks before.
 ***
 
