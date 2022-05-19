@@ -1,3 +1,20 @@
+# Week 7 (11 May, 2022)
+
+MIDTERMS WEEK
+
+***
+
+# Week 6 (4 May, 2022)
+It is already the middle of the week and we had our weekly meeting to discuss the work done for this week. We had to work on different diagrams assigned by Xhoel. The first group : Gentian, Ajla, Drini, had to work with Activity & Swimlane Diagrams. Second group : Anteo, Erta, Me, had to work with State Diagrams. Lastly, Xhoel would work with DFD(Data Flow Diagrams). 
+
+Each of us presented their diagrams. For the state diagrams first we chose VisualParadigm Software, but then after working with it decided to do the other remaining part of the diagrams with Draw.io. At the end we compared the work and it did not have many changes only visual ones. Also Draw.io was easier to use. As we discussed with the group the state diagrams were correct, we should only change one condition at the login part. 
+I was also in charge with the documentation part, so I put all the diagrams of this week in the third draft of Requirements Specification.
+   
+After talking through the work for this week, our leader assigned us the work for the upcoming week. Again, my group partners were Erta and Anteo. We have to operate with ERD Diagrams. 
+
+
+***
+
 # Week 5 (27 April, 2022)
 Today, we had our weekly meeting with the group. 
 
@@ -7,7 +24,7 @@ The work for the next stage will be mainly focused on creating and designing the
 
 * Data Flow Diagram - Xhoel
 * Activity & Swimlane Diagram – Gentian, Drini, Ajla
-* State Diagram – Me, Sara, Anteo 
+* State Diagram – Me, Erta, Anteo 
 
 
 ***
