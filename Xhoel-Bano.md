@@ -1,3 +1,38 @@
+# Week 7 (May 11, 2022)
+**Have fun**
+* Topics Discussed:
+1. Fun topics.
+2. Team building activities.
+
+Since this week are the midterms we thought it would be nice to leave a bit of the work behind and focus on the performance and mentality of our group, so we can give our best on the midterms and on the rest of the project.
+
+
+* Work for next week:
+    * Have fun – Ajla, Anteo, Drini, Erta, Gentian, Sara, Xhoel
+
+***
+
+# Week 6 (May 04, 2022)
+**Design, Work, Repeat**
+We discussed & analyzed the work done for this week. I finished Level-0 and Level-1 of the Data Flow Diagrams. Also, I made the first draft of the project Logo. The logo contains our name and also a simple merge of an "avatar" and a search icon that symbolizes what PPMS aims for, searching and finding people and creating opportunities. Also discussed with Sara in order to complete the third draft of the Requirements Specification Document.
+In the end separated the work for the next stage which will be mainly focused on creating and designing the sequence diagram, collaborative diagram, and ERD.
+
+1. I created and designed Data Flow diagrams. Based on the current work done, I produced the Level-0 & Level-1 Data Flow diagrams. Based on the next work I will produce also the next Levels of the DFD. Here are the results:
+
+DFD Level-0: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Data%20Flow%20Diagrams/Draft%201/DFD-Level-0.png
+DFD Level-1: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Data%20Flow%20Diagrams/Draft%201/DFD-Level-1.png
+
+2. I created and designed the first draft of the logo. All the group discussed and gave ideas to improve it. Later we will get to the final draft of the logo. 
+Logo result: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Logo/Draft%201/PPMS_Logo_Black.png
+
+3. Separated the work for next two weeks:
+    * Sequence Diagrams - Gentian, Drini, Ajla
+    * ERD – Erta, Sara, Anteo
+    * Collaboration Diagrams – Xhoel
+    * Combine work and form the fourth draft of the Requirements Specification Document. – Sara
+
+***
+
 # Week 5 (April 27, 2022)
 **Pair analyzing**
 
