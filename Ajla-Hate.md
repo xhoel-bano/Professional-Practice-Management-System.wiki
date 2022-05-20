@@ -1,4 +1,39 @@
+# Week 7 - 11 May 2022
+
+In this week we had midterms.
+
+# Week 6 - 04 May 2022
+
+In the sixth week of our project meetings we discussed about the tasks that we were assigned .
+Each group had to represent the assigned diagram .
+My group : me , Drini , and Genti had to do Activity and Swimlane Diagrams , and the other members of our team  had to deal with
+ State Diagrams , Data Flow and ERD diagrams .
+
+In this meeting we discussed the tasks for the following week too:
+
+1. Sequence Diagrams - Gentian, Drini, Ajla
+2. ERD – Erta, Sara, Anteo
+3. Collaboration Diagrams – Xhoel
+4. Combine work and form the fourth draft of the Requirements Specification Document. – Sara
+
 # Week 5 - 27 April 2022
+
+In the fifth week of our project meeting we discussed about the tasks that everyone of us had . 
+
+Personally i had to create visual prototype together with Erta. We created different versions of prototypes , and we had to discuss about them and choose the right 
+one for our project.
+We talked about the first draft of the Requirements Specification Document and every one of us suggested ideas for a better improvement.
+After every teammate discussed and presented their work , then we assigned the following tasks :
+
+ 1.creating and designing the activity & swimlane diagrams
+ 2.creating and designing the activity state diagrams & data flow diagrams (levels 0 & 1)
+ 
+After that we aldo decided the work dor the following week :
+
+Data Flow Diagram - Xhoel
+Activity & Swimlane Diagram – Gentian, Drini, Ajla
+State Diagram – Erta, Sara, Anteo
+
 # Week 4 - 20 April 2022
 
 After discussing all week for use cases we finally finished a extended version of our use cases called :Use Case Extended.
