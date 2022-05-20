@@ -1,3 +1,65 @@
+# Week 7 (May 11, 2022)
+**Have fun**
+* Topics Discussed:
+1. Fun topics.
+2. Team building activities.
+
+
+* Decisions Made:
+1. Since this week are the midterms we thought it would be nice to leave a bit of the work behind and focus on the performance and mentality of our group, so we can give our best on the midterms and on the rest of the project.
+
+
+* Work for next week:
+    * Have fun – Ajla, Anteo, Drini, Erta, Gentian, Sara, Xhoel
+
+***
+
+# Week 6 (May 04, 2022)
+**Design, Work, Repeat**
+* Topics Discussed:
+1. Discussed & analyzed the work done for this week.
+2. Discussed & analyzed the first draft of the project logo.
+3. Completed the third draft of the Requirements Specification Document.
+4. Discussed the next stage which will be mainly focused on creating and designing the sequence diagram, collaborative diagram and ERD.
+
+
+* Decisions Made:
+1. Discussed the work done through the week by each of us:
+* Gentian, Ajla, and Drini created and designed all the activity diagrams based on the use cases created before. Every step/case is well structured and explained through their activity diagrams. 
+
+Here are the results: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/Activity%20Diagrams/Draft%201
+Gentian: https://drive.google.com/drive/folders/1MMH5waTxW7wMBEpHRAbICtbLfxlCx3et
+Ajla: https://drive.google.com/drive/folders/1oRlYXL7PBVq6rZVbFhqX5RnLHIbhoHXk
+Drini: https://drive.google.com/drive/folders/1XgRxY9rk5MmrWtVLuzwr5nhKTWItDK_3
+
+* Erta, Sara, and Anteo worked together to create and design the 
+State Diagrams. They presented and explained in detail way their work. 
+
+Here are the results: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/State%20Diagrams/Draft%201
+
+* Xhoel created and designed Data Flow diagrams. Based on the current work done, Xhoel produced the Level-0 & Level-1 Data Flow diagrams. Based on the next work he will produce also the next Levels of the DFD. Here are the results:
+
+DFD Level-0: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Data%20Flow%20Diagrams/Draft%201/DFD-Level-0.png
+DFD Level-1: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Data%20Flow%20Diagrams/Draft%201/DFD-Level-1.png
+
+2. Xhoel created and designed the first draft of the logo. All the group discussed and gave ideas to improve it. Later we will get to the final draft of the logo. 
+Logo result: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Logo/Draft%201/PPMS_Logo_Black.png
+
+3. Completed the third draft of the Requirements Specification Document: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Requirements%20Specification%20Document/Bit7_Requirements_Specification_Draft_3.docx.pdf
+
+4. Discussed the next stage which will be mainly focused on creating and designing the sequence diagrams, collaboration diagrams & ERD.
+    * Sequence Diagrams - Gentian, Drini, Ajla
+    * ERD – Erta, Sara, Anteo
+    * Collaboration Diagrams – Xhoel
+
+
+* Work for next two weeks:
+    * Sequence Diagrams - Gentian, Drini, Ajla
+    * ERD – Erta, Sara, Anteo
+    * Collaboration Diagrams – Xhoel
+    * Combine work and form the fourth draft of the Requirements Specification Document. – Sara
+
+***
 
 # Week 5 (April 27, 2022)
 **Pair analyzing**
