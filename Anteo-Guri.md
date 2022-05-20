@@ -1,4 +1,11 @@
+# Week 7 (May 11, 2022)
+In this week we had midterms.
+***
+# Week 6 (May 4, 2022)
+For this week I was assigned to work with state diagrams together with Erta and Sara.
+For the next week I was assigned to work on the ERD diagram together with Erta and Sara. Gentian and Ajla have to work with Sequence diagrams. While Xhoel will be working with Collab diagrams.
 
+***
 # Week 5 (April 27, 2022)
 For this week we had to review and analyze each other's previous week work. 
 I had to review the use cases done by Drini, Genti and Alja, they had done a great job,
