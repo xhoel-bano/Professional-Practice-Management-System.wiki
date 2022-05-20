@@ -1,10 +1,16 @@
+# Week 8 (May 18, 2022)
+
+
+***
+
+
 # Week 7 (May 11, 2022)
 
                                                            Midterms
 
 ***
 
-# Week 6 (May 4, 2022) -not finished-
+# Week 6 (May 4, 2022) 
 
 This week we had to work on different diagrams, that were assigned to us by our leader. We were divided in two groups:
 
@@ -21,8 +27,12 @@ _Members:_
 * Me
 * Sara
 * Anteo 
-
 Xhoel had to work on Data flow diagrams.
+
+We were also assigned work for week 7. 
+Me, Sara, and Anteo had to work on the ERD diagrams.
+Gentian and Ajla have to work with Sequence diagrams.
+While Xhoel will be working with Collab diagrams.
 
 ***
 
