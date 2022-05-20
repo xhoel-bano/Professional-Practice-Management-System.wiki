@@ -25,13 +25,16 @@ one for our project.
 We talked about the first draft of the Requirements Specification Document and every one of us suggested ideas for a better improvement.
 After every teammate discussed and presented their work , then we assigned the following tasks :
 
- 1.creating and designing the activity & swimlane diagrams
- 2.creating and designing the activity state diagrams & data flow diagrams (levels 0 & 1)
+1.creating and designing the activity & swimlane diagrams
+
+2.creating and designing the activity state diagrams & data flow diagrams (levels 0 & 1)
  
-After that we aldo decided the work dor the following week :
+After that we decided the work for the following week :
 
 Data Flow Diagram - Xhoel
+
 Activity & Swimlane Diagram – Gentian, Drini, Ajla
+
 State Diagram – Erta, Sara, Anteo
 
 # Week 4 - 20 April 2022
