@@ -1,5 +1,20 @@
-# Week 8 (May 18, 2022)
+# Week 8 (May 26, 2022)
+Like in the previews week we looked through all the diagrams made by the group members. After looking through them and finalizing we have finished almost all the diagrams. Now we can slowly start building our project code wise, and give the diagrams and documentation the finishing touches.
 
+`We had our new work given to us by our leader:`
+* Me and Anteo have to work on the UI 
+* Xhoel and Gentian will be working on the backend 
+* Sara will be working on the documentation and correcting any information if it is needed.
+
+This work should be done by the first weeks of june!
+
+
+***
+
+# Week 8 (May 18, 2022)
+This week we had to review the diagrams made in the weeks beforehand and review the diagrams we had assigned for this week. 
+
+Everyone had done great work so the first draft was a success, _**we kept the same work**_ even for the week to come so we can give it the finishing touches and have a final product by the end of May. 
 
 ***
 
