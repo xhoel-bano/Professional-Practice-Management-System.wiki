@@ -1,3 +1,8 @@
+# Week 8
+After the midterm week we meet again each one presented their work  , I had to deal with Sequence Diagrams , these diagrams were related with the use cases I have been working until now . My team was the same as the weeks before , we shared ideas helped each other and everything was fine . 
+The job for the next week is to deal with Component Diagram .
+***
+
 # Week 7 
 
 Midterm
