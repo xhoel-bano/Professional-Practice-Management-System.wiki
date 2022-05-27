@@ -1,3 +1,49 @@
+# Week 8 (May 18, 2022)
+**Sequence, Collab, ERD**
+* Topics Discussed:
+1. Discussed & analyzed the work done for this week.
+2. Completed the fourth draft of the Requirements Specification Document.
+3. Discussed the next stage which will be mainly focused on creating and designing the final ERD, and generating RS and SQL. Also will be focused on creating and designing Component Diagram, Deployment diagrams & Class Diagram. Furthermore, we will analyze and revisit Sequence Diagrams and generate Collaboration Diagrams' and final drafts from them.
+
+
+* Decisions Made:
+1. Discussed the work done through the week by each of us:
+* Gentian, Ajla, and Drini created and designed all the sequence diagrams based on the use cases created before. Every step/case is well structured and explained through its sequence diagrams. 
+
+  * Here are the results: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/Sequence%20Diagrams/Draft%201
+
+  * Gentian: https://drive.google.com/drive/folders/1hsEXsvy8Gc6szS2efjYalV-b_AEWnF3o
+
+  * Ajla: https://drive.google.com/drive/folders/1hxm7QNTkBtjh_aFPwThVCFRaPTVuJZXr
+
+  * Drini: https://drive.google.com/drive/folders/1hxm7QNTkBtjh_aFPwThVCFRaPTVuJZXr
+
+
+* Erta, Sara, and Anteo worked together to create and design the  ERD. They presented and explained in detail way their work. 
+  * Here are the result of the first draft: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/ERD/Draft%201/ERD%20Draft%201.png
+
+* Xhoel created and designed some of the collaboration diagrams. Since sequence diagrams needed to be revisited and redesigned the collaboration diagram task is blocked.
+  * Collaboration Diagram Draft 1: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/Collaboration%20Diagrams/Draft%201.
+
+2. Sara completed the fourth draft of the Requirements Specification Document: 
+   * 4-th draft: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Requirements%20Specification%20Document/Bit7_Requirements_Specification_Draft_4.docx.pdf
+
+3. Discussed about the next stage which will be mainly focused on creating and designing the sequence diagrams, collaboration diagrams & ERD.
+
+* Work for next two weeks:
+    * Sequence Diagrams - Gentian, Drini, Ajla
+    * Analyze Sequence Diagrams - Drini, Ajla
+    * Continue with Collaboration Diagram – Drini, Ajla
+    * Component Diagram – Drini
+    * Deployment Diagram – Ajla
+    * Class Diagram - Gentian
+    * Create & Design fully functional UI – Erta, Anteo
+    * Continue ERD, generate RS & SQL – Xhoel
+    * Implementation & documentation - Sara
+
+
+***
+
 # Week 7 (May 11, 2022)
 **Have fun**
 * Topics Discussed:
