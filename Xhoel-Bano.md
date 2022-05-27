@@ -1,3 +1,25 @@
+# Week 8 (May 18, 2022)
+**Sequence, Collab, ERD**
+1. Topics Discussed:
+We discussed & analyzed the work done for this week. I finished some of the Collaboration Diagrams. As some sequence diagrams need to be revisited and designed this task is blocked by that task. Also discussed with Sara in order to complete the fourth draft of the Requirements Specification Document.
+In the end separated the work for the next stage which will be mainly focused on creating and designing the class, component, and deployment diagram. I will be responsible to analyse the ERD diagram and generate Relational Schema and SQL code from it.
+
+* Collaboration Diagram Draft 1: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/Collaboration%20Diagrams/Draft%201.
+
+2. Separated the work for next two weeks:
+    * Sequence Diagrams - Gentian, Drini, Ajla
+    * Sequence Diagrams - Gentian, Drini, Ajla
+    * Analyze Sequence Diagrams - Drini, Ajla
+    * Continue with Collaboration Diagram – Drini, Ajla
+    * Component Diagram – Drini
+    * Deployment Diagram – Ajla
+    * Class Diagram - Gentian
+    * Create & Design fully functional UI – Erta, Anteo
+    * Continue ERD, generate RS & SQL – Xhoel
+    * Implementation & documentation - Sara
+
+***
+
 # Week 7 (May 11, 2022)
 **Have fun**
 * Topics Discussed:
