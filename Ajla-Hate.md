@@ -4,7 +4,7 @@ In this week we generally discussed what had we done until then since it was the
 Our teamleader assigned to us tasks that we had to do for the following week .
 Me Drini and Gentian had to do Sequence Diagrams based on the use cases we created before meanwhile Erta ,Sara and Anteo worked on the ERD .
 In the other hand Xhoel had to deal with  collaboration diagrams . 
-This is all we had to do for the following week :) .
+This is all we had to do for the week :) .
 
 # Week 7 - 11 May 2022
 
