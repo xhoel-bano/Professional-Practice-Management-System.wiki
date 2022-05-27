@@ -1,3 +1,11 @@
+# Week 8 (May 18, 2022)
+This week we had to review the diagrams made in the previous weeks and discuss about the diagrams we had assigned for this week.
+
+Everyone had done a great job on their first draft, and we kept the same assignments for the next week so we can finish all of them.
+All the diagrams must be finished by the end of May.
+***
+
+
 # Week 7 (May 11, 2022)
 In this week we had midterms.
 ***
