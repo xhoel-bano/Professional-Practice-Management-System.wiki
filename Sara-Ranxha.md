@@ -1,3 +1,19 @@
+# Week 9 (26 May, 2022)
+
+
+
+***
+
+# Week 8 (18 May, 2022)
+Today was our first meeting after midterms. We again went through the diagrams from the previous week, by analyzing and reviewing all the work done and  decided to once again revise the swimlane diagrams. After finishing the diagrams and giving the final touches to the documentation, we should begin coding. So our group leader assigned each of us the respective work : 
+* I will be working on the documentation and correcting any information if it is needed.
+* Erta and Anteo have to work on the UI 
+* Xhoel and Gentian will be working on the backend 
+
+For the next week, me, Erta & Anteo are going to work with the entity relation diagram & then I have to put the ERD as well as the sequence diagrams, which will be done by Ajla, Drini & Genti,  at the fourth draft of the documentation.
+
+***
+
 # Week 7 (11 May, 2022)
 
 > Midterms Week
