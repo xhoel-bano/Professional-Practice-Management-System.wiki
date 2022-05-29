@@ -1,3 +1,9 @@
+# Week 9  - 26/05/2022
+
+We discused about what all of us did and our leader gave me the tasks to do next week. Since we still had time until our next lesson wedesided to check our ERD tables in order to fix them. During which me and the group leader had a clash of opinions about how the ERD should work which I relucantly decided to accept.
+
+***
+
 # Week 8  - 18/05/2022
 
 We meet after the midterms and discused how we will procede from here on out. I was tasked to work on Sequence diagrams with 2 other team members. We also talked about opinions that we had and what taskes we wanted to work on in the coming weeks.
