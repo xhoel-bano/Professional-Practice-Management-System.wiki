@@ -1,9 +1,13 @@
-# Week 8
+# Week 9 - May 26, 2022
+This week we meet again , each one of us presented their work . I presented the Component Diagram I was assigned .  Component part is separated in these components : Registration Management , Authentication Management , Verification  Management, Profile Management , Job/Internship Management .  This week my job was not in the group as the weeks before .  
+***
+
+# Week 8 - May 18, 2022
 After the midterm week we meet again each one presented their work  , I had to deal with Sequence Diagrams , these diagrams were related with the use cases I have been working until now . My team was the same as the weeks before , we shared ideas helped each other and everything was fine . 
 The job for the next week is to deal with Component Diagram .
 ***
 
-# Week 7 
+# Week 7 - May 11, 2022
 
 Midterm
 
