@@ -1,5 +1,5 @@
 # Week 9 - May 26, 2022
-This week we meet again , each one of us presented their work . I presented the Component Diagram I was assigned .  Component view is separated in these components : Registration Management , Authentication Management , Verification  Management, Profile Management , Job/Internship Management .  This week my job was not in the group as the weeks before .  The job for the next week is related with documentation . 
+This week we meet again , each one of us presented their work . I presented the Component Diagram I was assigned .  Component view is separated in these components : Registration Management , Authentication Management , Verification  Management, Profile Management , Job/Internship Management .  This week my job was not in the group as the weeks before .  The job for the next week is to do Collaboration Diagram . 
 ***
 
 # Week 8 - May 18, 2022
