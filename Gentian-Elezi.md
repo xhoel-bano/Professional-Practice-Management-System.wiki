@@ -1,3 +1,9 @@
+# Week 10  - 01/06/2022
+
+WE had a brief meeting where I talked about what i had done about class diagrams and I expesed some problems that I discovered about ERD that needed to be fixed. After that Xhoel gave us our next tasks and then after a brief Q&A about other problems we discovered we closed the meeting.
+
+***
+
 # Week 9  - 26/05/2022
 
 We discused about what all of us did and our leader gave me the tasks to do next week. Since we still had time until our next lesson wedesided to check our ERD tables in order to fix them. During which me and the group leader had a clash of opinions about how the ERD should work which I relucantly decided to accept.
