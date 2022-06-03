@@ -1,4 +1,4 @@
-# Week 8 (May 26, 2022)
+# Week 9 (May 26, 2022)
 Like in the previews week we looked through all the diagrams made by the group members. After looking through them and finalizing we have finished almost all the diagrams. Now we can slowly start building our project code wise, and give the diagrams and documentation the finishing touches.
 
 `We had our new work given to us by our leader:`
