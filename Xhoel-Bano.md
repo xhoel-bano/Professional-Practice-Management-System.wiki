@@ -1,3 +1,25 @@
+# Week 9 (May 26, 2022)
+**Sprint Design**
+1. Topics Discussed:
+We discussed & analyzed the work done for this week. I finished ER and RS. Also discussed with Sara in order to complete the fifth draft of the Requirements Specification Document.
+In the end separated the work for the next stage which will be mainly focused on creating and designing the Object Diagram, Data Flow Level 2, and Backend. Furthermore, we will analyze and revisit Activity Diagrams, and Sequence Diagrams and generate Collaboration Diagrams' final draft from them. I will be responsible to analyse the ERD diagram and generate Relational Schema and SQL code from it.
+
+
+* I continued to create and design ERD and generated RS and SQL for the database.
+  * Results: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/ERD/Draft%202/ERD%20Draft%202%20Final.png
+
+2. Separated the work for the next two weeks:
+    * Analyze Sequence Diagrams - Drini, Ajla, Sara
+    * Continue with Collaboration Diagram – Drini, Ajla, Sara
+    * Object Diagram - Gentian
+    * Create & Design fully functional UI – Erta, Anteo
+    * Project Timetable, Network Analysis, Gantt Chart – Erta, Anteo
+    * Data Flow diagram Level 2 – Xhoel
+    * Backend (code) – Gentian, Xhoel
+    * Documentation - Sara
+
+***
+
 # Week 8 (May 18, 2022)
 **Sequence, Collab, ERD**
 1. Topics Discussed:
