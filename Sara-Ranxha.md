@@ -1,4 +1,17 @@
+# Week 10 (1 June, 2022)
+
+
+***
+
 # Week 9 (26 May, 2022)
+It is already the middle of the week and we had our weekly meeting to discuss the work done for this week. We started discussing the sequence diagrams made by Ajla, Drini & Genti. They were fine only they needed to add semicolons at the end of each object. Then we analyzed the work done by my group: ERD Diagram. The entities, attributes and relationships were correct. Xhoel will only take care with the constraints part. 
+
+[Our Work : ERD](https://drive.google.com/drive/folders/1uVg33E7r16Uz4zrxU0UCiFivwZw8ZeTP)
+
+At the end of the meet, Xhoel also assigned us the work for the next week:
+* I will be working on the documentation and the implementation part 
+* Erta and Anteo have to work on the UI 
+* Xhoel, Drin & Ajla --> Component Diagrams
 
 
 
