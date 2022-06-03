@@ -1,3 +1,47 @@
+# Week 9 (May 26, 2022)
+**Sprint Design**
+* Topics Discussed:
+1. Discussed & analyzed the work done for this week.
+2. Completed the fifth draft of the Requirements Specification Document.
+3. Discussed the next stage which will be mainly focused on creating and designing the Object Diagram, Data Flow Level 2, and Backend. Furthermore, we will analyze and revisit Activity Diagrams, and Sequence Diagrams and generate Collaboration Diagrams' final draft from them.
+
+
+* Decisions Made:
+1. Discussed the work done through the week by each of us:
+* Gentian created and designed class diagrams.
+  * Results: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Class%20Diagram/Draft%201/Class%20Diagram.png
+
+* Xhoel continues to create and design ERD and generated RS and SQL for the database.
+  * Results: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/ERD/Draft%202/ERD%20Draft%202%20Final.png
+
+* Drini created and designed the Component diagram.
+  * Results: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Component%20Diagram/Draft%201/Component%20Diagram.drawio.png
+
+* Ajla created and designed the Deployment diagram.
+  * Results: https://github.com/xhoel-bano/Professional-Practice-Management System/blob/main/Deployment%20Diagram/Draft%201/Deployment%20Diagram.drawio.png
+
+* Erta and Anteo worked on designing the UI (frontend).
+
+* Sara completed the implementation part of the Requirements document and combined work and form the fifth draft of the Requirements Specification Document.
+  * Results: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Requirements%20Specification%20Document/Bit7_Requirements_Specification_Draft_5.docx.pdf
+
+2. Sara completed the fifth draft of the Requirements Specification Document: 
+   * 5-th draft: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Requirements%20Specification%20Document/Bit7_Requirements_Specification_Draft_5.docx.pdf
+
+3. Discussed about the next stage which will be mainly focused on creating and designing the sequence diagrams, collaboration diagrams & ERD.
+
+* Work for next two weeks:
+    * Analyze Sequence Diagrams - Drini, Ajla, Sara
+    * Continue with Collaboration Diagram – Drini, Ajla, Sara
+    * Object Diagram - Gentian
+    * Create & Design fully functional UI – Erta, Anteo
+    * Project Timetable, Network Analysis, Gantt Chart – Erta, Anteo
+    * Data Flow diagram Level 2 – Xhoel
+    * Backend (code) – Gentian, Xhoel
+    * Documentation - Sara
+
+***
+
 # Week 8 (May 18, 2022)
 **Sequence, Collab, ERD**
 * Topics Discussed:
@@ -41,7 +85,6 @@
     * Continue ERD, generate RS & SQL – Xhoel
     * Implementation & documentation - Sara
 
-
 ***
 
 # Week 7 (May 11, 2022)
@@ -59,7 +102,7 @@
     * Have fun – Ajla, Anteo, Drini, Erta, Gentian, Sara, Xhoel
 
 ***
-
+](https://www.youtube.com/watch?v=k6tqKZOlu1w)
 # Week 6 (May 04, 2022)
 **Design, Work, Repeat**
 * Topics Discussed:
