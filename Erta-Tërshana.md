@@ -1,5 +1,26 @@
+# Week 11 (June 8, 2022)
+This week we finished the UI, with all its necessities to be functional, pleasing for the eye, and simple to use. We also adapted our old diagrams to the new ERD. Most diagrams are done and all that is left is the documentation and the back end.
+We will be focusing on that in our last week of the project, which also concludes the presentation of our final product.
+
+_We were assigned our last works :_
+* Documentation and proper labeling of the diagrams 
+* Back-end of the project
+* Creating PDF forms , from PHP
+
+***
+
+# Week 10 (June 1, 2022)
+
+This week was mostly focused on the UI and the editing of the ERD diagrams. The UI is made with HTML, CCS, and JS. The template was found online and the adaption was made by me and Anteo. Except for the UI the other group members had to work on documentation, diagrams, and some back end.
+The Ui is quite simple and user-friendly, since every button is self-explanatory, and whenever a button is clicked when the new page is opened it also shows, the user what they have opened.
+
+`For next week we have to finish the UI completely, as well as the Timeline graphics.`
+
+Since we have changed the ERD a little, we will be also adapting some of the diagrams to the new ERD. This also concludes our work for the coming week.
+
+***
 # Week 9 (May 26, 2022)
-Like in the previews week we looked through all the diagrams made by the group members. After looking through them and finalizing we have finished almost all the diagrams. Now we can slowly start building our project code wise, and give the diagrams and documentation the finishing touches.
+Like in the previews week we looked through all the diagrams made by the group members. After looking through them and finalizing we have finished almost all the diagrams. Now we can slowly start building our project code-wise, and give the diagrams and documentation the finishing touches.
 
 `We had our new work given to us by our leader:`
 * Me and Anteo have to work on the UI 
