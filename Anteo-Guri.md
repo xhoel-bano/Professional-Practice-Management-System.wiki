@@ -1,3 +1,16 @@
+# Week 10 (June 1, 2022)
+For this week I had to research to find a suiting UI template so we could use for our website.
+Then started adapting it for our needs. The website is neatly laid down, intuitive and easy to use.
+***
+
+
+# Week 9 (May 26, 2022)
+We looked through all the diagrams made by all the group members. By this point we have almost finished
+all the diagrams and can start working with code.
+Me and Erta got assigned to work with the UI.
+***
+
+
 # Week 8 (May 18, 2022)
 This week we had to review the diagrams made in the previous weeks and discuss about the diagrams we had assigned for this week.
 
