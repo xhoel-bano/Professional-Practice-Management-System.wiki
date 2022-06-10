@@ -1,3 +1,47 @@
+# Week 10 (June 01, 2022)
+**Keep updating**
+* Topics Discussed:
+1. Discussed & analyzed the work done for this week.
+2. Completed the fifth draft of the Requirements Specification Document.
+3. Discussed the next stage which will be mainly focused on creating and designing the final draft of sequence and collaboration diagrams, last edits on UI. Created the MVC pattern for the backend and completed the sixth draft of the Requirements Specifications Document.
+
+
+* Decisions Made:
+1. Discussed the work done through the week by each of us:
+* Analyze Sequence Diagrams - Drini, Ajla, Sara
+  * Results: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/Sequence%20Diagrams/Draft%201
+
+* Created the first draft of the object diagram – Gentian
+  * Results: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/Object%20Diagram/Draft%201
+
+* Create & Design fully functional UI – Erta, Anteo
+
+* Sara completed the implementation part of the Requirements document and combined work and form the fifth draft of the Requirements Specification Document:   * Results: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Requirements%20Specification%20Document/Bit7_Requirements_Specification_Draft_5.docx.pdf
+
+
+2. Sara completed the fifth draft of the Requirements Specification Document: 
+   * 5-th draft: https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Requirements%20Specification%20Document/Bit7_Requirements_Specification_Draft_5.docx.pdf
+
+2. Discussed the next stage which will be mainly focused on creating and designing:
+    * Project Timetable, Network Analysis, Gantt Chart – Erta, Anteo
+    * Data Flow diagram Level 2 – Xhoel
+    * MVC pattern, Backend (code) – Gentian, Xhoel, Anteo
+    * Final draft of sequence and collaboration diagrams – Ajla, Drini, Sara.
+    * Final draft of UI. – Erta, Anteo
+    * Documentation - Sara
+
+
+* Work for next week:
+    * Analyze Sequence Diagrams - Drini, Ajla, Sara
+    * Project Timetable, Network Analysis, Gantt Chart – Erta, Anteo
+    * Data Flow diagram Level 2 – Xhoel
+    * MVC pattern, Backend (code) – Gentian, Xhoel, Anteo
+    * Final draft of sequence and collaboration diagrams – Ajla, Drini, Sara.
+    * Final draft of UI. – Erta, Anteo
+    * Documentation - Sara
+
+***
+
 # Week 9 (May 26, 2022)
 **Sprint Design**
 * Topics Discussed:
