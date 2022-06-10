@@ -1,4 +1,8 @@
-# Week 10 (1 June, 2022)
+#Week 11 (8 June, 2022)
+
+***
+
+#Week 10 (1 June, 2022)
 Today was our weekly meeting with the group at the D-building. We started discussing and analyzing the work done for this week. Erta & Anteo have been working with the design of UI. They presented us the work done so far. My work for this week was to complete the implementation part of the Requirements document and combine work to form the fifth draft of Requirements Specification Document:
 
 https://github.com/xhoel-bano/Professional-Practice-Management-System/blob/main/Requirements%20Specification%20Document/Bit7_Requirements_Specification_Draft_5.docx.pdf
