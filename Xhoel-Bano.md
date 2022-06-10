@@ -1,6 +1,7 @@
 # Week 10 (June 01, 2022)
 **Keep updating**
-* Topics Discussed:
+1. Topics Discussed:
+
 We discussed & analyzed the work done for this week. I finished the back-end MVC pattern. Also discussed with Sara in order to complete the fifth draft of the Requirements Specification Document.
 In the end separated the work for the next stage which will be mainly focused on creating and designing the final draft of sequence and collaboration diagrams, and the last edits on UI. Created the MVC pattern for the backend and completed the sixth draft of the Requirements Specifications Document.
 
