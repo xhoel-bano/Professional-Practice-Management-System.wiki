@@ -1,3 +1,20 @@
+# Week 10 (June 01, 2022)
+**Keep updating**
+* Topics Discussed:
+We discussed & analyzed the work done for this week. I finished the back-end MVC pattern. Also discussed with Sara in order to complete the fifth draft of the Requirements Specification Document.
+In the end separated the work for the next stage which will be mainly focused on creating and designing the final draft of sequence and collaboration diagrams, and the last edits on UI. Created the MVC pattern for the backend and completed the sixth draft of the Requirements Specifications Document.
+
+2. Separated the work for the next two weeks:
+    * Analyze Sequence Diagrams - Drini, Ajla, Sara
+    * Project Timetable, Network Analysis, Gantt Chart – Erta, Anteo
+    * Data Flow diagram Level 2 – Xhoel
+    * MVC pattern, Backend (code) – Gentian, Xhoel, Anteo
+    * Final draft of sequence and collaboration diagrams – Ajla, Drini, Sara.
+    * Final draft of UI. – Erta, Anteo
+    * Documentation - Sara
+
+***
+
 # Week 9 (May 26, 2022)
 **Sprint Design**
 1. Topics Discussed:
