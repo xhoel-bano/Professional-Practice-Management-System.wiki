@@ -1,3 +1,11 @@
+# Week 11 -June 8, 2022
+This meeting I presented collaboration diagrams to my teammates . The project is  already finishing  everyone presented their job, we believe our project
+will be completed and ready to be presented  .  
+***
+
+# Week 10 -June 1, 2022
+During this week I had to analyze the sequence diagrams , we discuss with professor and fixed some small mistakes . This changes are important because collaboration diagram is related with sequence diagrams . The job for the next week is to finish collaboration diagrams . 
+***
 # Week 9 - May 26, 2022
 This week we meet again , each one of us presented their work . I presented the Component Diagram I was assigned .  Component view is separated in these components : Registration Management , Authentication Management , Verification  Management, Profile Management , Job/Internship Management .  This week my job was not in the group as the weeks before .  The job for the next week is to do Collaboration Diagram . 
 ***
