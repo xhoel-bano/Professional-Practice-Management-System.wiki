@@ -1,3 +1,9 @@
+# Week 11  - 15/06/2022
+
+During this week i worked on the backed. I had to make the pages for admin and business functional. We also had our final meeting. Xhoel explained what we had to do until friday and how the document and the CD will be prepared. I shared with him some problems I encountered while working with backend and we discused how to solve them.
+
+***
+
 # Week 10  - 01/06/2022
 
 WE had a brief meeting where I talked about what i had done about class diagrams and I expesed some problems that I discovered about ERD that needed to be fixed. After that Xhoel gave us our next tasks and then after a brief Q&A about other problems we discovered we closed the meeting.
