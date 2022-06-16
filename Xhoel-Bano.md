@@ -1,3 +1,20 @@
+# Week 11 (June 08, 2022)
+**Final Sprint**
+1. Topics Discussed:
+
+We discussed & analyzed the work done for this week. We completed the final draft of the Requirements Specification Document. Furthermore, discussed the next stage which will be mainly focused on creating the final repo and getting ready for the presentation on 17 June.
+
+* I completed the Data Flow diagram Level 2 – Xhoel
+  * Results: https://drive.google.com/drive/folders/18-G2UsEzeVnJ6R9YTVW_6VqABkCuh4kz
+
+* Also, assisted in the backend coding of the software.
+
+2. Discussed and separated the work for the next stage which will be mainly focused on creating and designing:
+    * Backend (code) – Gentian, Xhoel, Anteo
+    * Final draft of Requirements Specification Document - Sara
+
+***
+
 # Week 10 (June 01, 2022)
 **Keep updating**
 1. Topics Discussed:
