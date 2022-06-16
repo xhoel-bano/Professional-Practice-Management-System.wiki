@@ -1,6 +1,15 @@
 # Week 11 - 08 June 2022
+The week before presentation .
+We had to have everything ready and almost finished , all the group discussed the finished front end , and gave our opinion on it for a better version of it .After all the changes of the diagrams Sara tried to get everything together in the documentation , so everything was arranged in the right way .
+The final step was the backend part that is going to be developed by Gentian and Xhoel . All this week will be focused on the backend part , and adding it to the documentation .
 
 # Week 10 - 01 June 2022
+
+In the tenth week we met again and since were one of the last meetings .
+The only thing that has been left was the visual part of our project .
+We generally talked about the frontend of our project , for which Erta nad Anteo is responsible .
+Everyone of us gave a unique opinion about the UI part . While the front was going to be developed , other members of the group had to deal with documentation , diagrams and backend part .
+Me and Drini had to get ready the final draft for sequence diagrams and collaboration diagrams , meanwhile Sara had to put everything on the documentation .
 
 # Week 9 - 25 May 2022
 
