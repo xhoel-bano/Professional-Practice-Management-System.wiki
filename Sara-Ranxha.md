@@ -1,4 +1,12 @@
 # Week 11 (8 June, 2022)
+It is almost the end of our journey. Today we gathered as usual at the D-building. We started discussing & analyzing the work done for this week: 
+* UI Implementation done by Erta and Anteo
+* Final update of sequence and collaboration diagrams which was done by me, Drini and Ajla.
+
+Almost all the diagrams were finished. Then, we discussed the next stage which will be mainly focused on creating and designing. The final touches for the next week: 
+* Backend by Xhoel, Genti, Anteo.
+* Project Timetable, Network Analysis, Gantt Chart by Erta, Anteo.
+* Documentation by me.
 
 ***
 
