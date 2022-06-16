@@ -1,3 +1,42 @@
+# Week 11 (June 08, 2022)
+**Final Sprint**
+* Topics Discussed:
+1. Discussed & analyzed the work done for this week.
+2. Completed the final draft of the Requirements Specification Document.
+3. Discussed the next stage which will be mainly focused on creating the final repo and getting ready for the presentation on 17 June.
+
+
+* Decisions Made:
+1. Discussed the work done through the week by each of us:
+* Analyze Sequence Diagrams - Drini, Ajla, Sara
+  * Results: https://github.com/xhoel-bano/Professional-Practice-Management-System/tree/main/Sequence%20Diagrams/Draft%201
+
+* Analyze Sequence Diagrams - Drini, Ajla, Sara
+  * Results:  https://drive.google.com/drive/folders/1xb4fnCKDuGGhcWslgy7IgJOEHBt-Xl7B
+
+* Project Timetable, Network Analysis, Gantt Chart – Erta, Anteo
+  * Results: https://drive.google.com/drive/folders/1tBUE2Y4PGZBPEfTSAJnQMd24pN1v67D4
+
+* Data Flow diagram Level 2 – Xhoel
+  * Results: https://drive.google.com/drive/folders/18-G2UsEzeVnJ6R9YTVW_6VqABkCuh4kz
+
+* Sara completed the final draft of Requirements Specification Document. 
+  * Results:https://docs.google.com/document/d/1S7dqEEpbpjgkOwh6RycocKUWejpdo9rj/edit?rtpof=true
+
+* Discussed the next stage which will be mainly focused on creating and designing:
+
+
+2. Discussed the next stage which will be mainly focused on creating and designing:
+    * Backend (code) – Gentian, Xhoel, Anteo
+    * Final draft of Requirements Specification Document - Sara
+
+
+* Work for next week:
+    * Backend (code) – Gentian, Xhoel, Anteo
+    * Final draft of Requirements Specification Document - Sara
+
+***
+
 # Week 10 (June 01, 2022)
 **Keep updating**
 * Topics Discussed:
