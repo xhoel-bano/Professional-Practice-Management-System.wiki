@@ -20,7 +20,7 @@
 * Data Flow diagram Level 2 – Xhoel
   * Results: https://drive.google.com/drive/folders/18-G2UsEzeVnJ6R9YTVW_6VqABkCuh4kz
 
-* Sara completed the final draft of Requirements Specification Document. 
+* Sara completed the final draft of the Requirements Specification Document. 
   * Results:https://docs.google.com/document/d/1S7dqEEpbpjgkOwh6RycocKUWejpdo9rj/edit?rtpof=true
 
 * Discussed the next stage which will be mainly focused on creating and designing:
