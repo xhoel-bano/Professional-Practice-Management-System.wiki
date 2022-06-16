@@ -1,3 +1,13 @@
+# Week 11 - 08 June 2022
+
+# Week 10 - 01 June 2022
+
+# Week 9 - 25 May 2022
+
+In our ninth week we did as always , 
+Firstly everyone of us presented in front of the team the work that had to do , and then we started discussing between us for the better version of everyone's work . The whole group gave priority to ERD checking in order to gain the best version of them .
+Secondly , our leader started to give us respective tasks that we had to do for the following week .
+
 # Week 8 - 18 May 2022
 
 In this week we generally discussed what had we done until then since it was the week after the midterms .
